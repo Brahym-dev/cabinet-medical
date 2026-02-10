@@ -10,7 +10,7 @@ import java.time.LocalTime;
 import java.util.Date;
 
 public record RendezVousCreateDto(
-     Long id,
+    Long id,
     String titre,
     Date dateRDV,
     LocalTime heureDebut,

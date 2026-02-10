@@ -16,7 +16,6 @@ public class Consultation {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-
     private Date dateConsultation;
     private String diagnostique;
     private String observation;
@@ -33,15 +32,10 @@ public class Consultation {
     private double montantConsultation;
     private double montantTotal;
 
-    @OneToMany(mappedBy = "consultation", fetch = FetchType.LAZY)
-    private List<Versement> versements;
-
-    @ManyToOne
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
     private MotifConsultation motifConsultation;
 
-    @ManyToOne
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
     private Patient patient;
 
-    @OneToMany(mappedBy = "consultation", fetch = FetchType.LAZY)
-    private List<Ordonnance> ordonnances;
 }

@@ -8,14 +8,11 @@ import jakarta.validation.constraints.NotNull;
 import java.util.Date;
 
 public record DocumentCreateDto(
-        //@NotNull(message = "obligatoire.")
         @NotBlank(message = "obligatoire.")
         String entete,
         @NotBlank(message = "obligatoire.")
-        @NotBlank(message = "obligatoire.")
         String corps,
         @NotBlank(message = "obligatoire.")
-        @NotBlank
         String pied,
 
         @NotNull

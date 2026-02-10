@@ -35,7 +35,8 @@ public class Patient {
     private String antecedentsMedicaux;
     private String antecedentAutres;
 
-    @ManyToOne
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "typeCouvertureMedicale_id", nullable = false)
     private  TypeCouvertureMedicale typeCouvertureMedicale;
 
 
