@@ -16,6 +16,7 @@ public class OrdonnanceDto {
     private Date dateOrdonnance;
     private Date heureOrdonnance;
     private String observation;
+    private Long consultationId;
 
 
     // Convert Entity to DTO

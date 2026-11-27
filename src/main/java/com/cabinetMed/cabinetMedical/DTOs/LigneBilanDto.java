@@ -16,26 +16,25 @@ public class LigneBilanDto {
 
     // Convert Entity to DTO
     public static LigneBilanDto fromEntity(LigneBilan entity) {
-       /* if (entity == null) {
+        if (entity == null) {
             return null;
         }
         return LigneBilanDto.builder()
                 .id(entity.getId())
                 .observation(entity.getObservation())
-                .build();*/
-        return null;
+                .build();
+
     }
 
     // Convert DTO to Entity
     public static LigneBilan toEntity(LigneBilanDto dto) {
-        /*if (dto == null) {
+        if (dto == null) {
             return null;
         }
         return LigneBilan.builder()
                 .id(dto.getId())
                 .observation(dto.getObservation())
-                .build();*/
-        return null;
+                .build();
     }
 
 

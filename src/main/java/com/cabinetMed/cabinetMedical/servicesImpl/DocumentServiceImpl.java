@@ -36,7 +36,7 @@ public class DocumentServiceImpl implements DocumentService {
 
         Document documentSaved = documentRepository.save(document);
         return DocumentMapper.toResponse(documentSaved);
-    };
+    }
 
     @Override
     public DocumentResponseDto getById(Long id) {

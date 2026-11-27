@@ -30,6 +30,30 @@ public class PatientMapper {
                 .build();
     }
 
+    public static PatientCreateDto fromEntity(Patient request){
+        return PatientCreateDto.builder()
+                .nom(request.getNom())
+                .prenom(request.getPrenom())
+                .adresse(request.getAdresse())
+                .telephone(request.getTelephone())
+                .email(request.getEmail())
+                .dateNaissance(request.getDateNaissance())
+                .groupeSanguin(request.getGroupeSanguin())
+                .situationFamiliale(request.getSituationFamiliale())
+                .numeroAssurance(request.getNumeroAssurance())
+                .sexe(request.getSexe())
+                .profession(request.getProfession())
+                .solde(request.getSolde())
+                .cnie(request.getCnie())
+                .notes(request.getNotes())
+                .antecedentFamiliaux(request.getAntecedentFamiliaux())
+                .antecedentsChurirgicaux(request.getAntecedentsChurirgicaux())
+                .antecedentsMedicaux(request.getAntecedentsMedicaux())
+                .antecedentAutres(request.getAntecedentAutres())
+                .typeCouvertureMedicaleId(request.getTypeCouvertureMedicale().getId())
+                .build();
+    }
+
     public static PatientResponseShortDto toResponseShort(Patient patient){
         return new PatientResponseShortDto(
                 patient.getId(),

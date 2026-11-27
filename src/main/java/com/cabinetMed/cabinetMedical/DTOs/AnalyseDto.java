@@ -52,7 +52,6 @@ public class AnalyseDto {
 
     public static Analyse entityFromDTO(AnalyseDto analyseDto) {
         Analyse analyse = new Analyse();
-        analyse.setId(analyseDto.getId());
         analyse.setDesignation(analyseDto.getDesignation());
         analyse.setAbrege(analyseDto.getAbrege());
         if (analyseDto.getLigneBilanDtos() != null) {

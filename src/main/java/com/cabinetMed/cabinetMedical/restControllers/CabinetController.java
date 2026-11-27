@@ -2,11 +2,11 @@ package com.cabinetMed.cabinetMedical.restControllers;
 
 import com.cabinetMed.cabinetMedical.DTOs.CabinetCreateDto;
 import com.cabinetMed.cabinetMedical.DTOs.CabinetResponseDto;
-import com.cabinetMed.cabinetMedical.entities.Cabinet;
 import com.cabinetMed.cabinetMedical.exception.GlobalResponse;
 import com.cabinetMed.cabinetMedical.services.CabinetService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -17,6 +17,7 @@ import java.util.List;
 @RequiredArgsConstructor
 public class CabinetController {
 
+    @Autowired
     private final CabinetService cabinetService;
 
     @PostMapping

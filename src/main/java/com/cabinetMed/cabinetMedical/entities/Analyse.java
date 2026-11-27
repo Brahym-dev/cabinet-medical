@@ -7,7 +7,8 @@ import java.util.List;
 
 @AllArgsConstructor
 @NoArgsConstructor
-
+@Getter
+@Setter
 @Builder
 @Entity
 public class Analyse {
@@ -21,35 +22,5 @@ public class Analyse {
     private List<LigneBilan> ligneBilans;
 
 
-    public Long getId() {
-        return id;
-    }
 
-    public void setId(Long id) {
-        this.id = id;
-    }
-
-    public String getDesignation() {
-        return designation;
-    }
-
-    public void setDesignation(String designation) {
-        this.designation = designation;
-    }
-
-    public String getAbrege() {
-        return abrege;
-    }
-
-    public void setAbrege(String abrege) {
-        this.abrege = abrege;
-    }
-
-    public List<LigneBilan> getLigneBilans() {
-        return ligneBilans;
-    }
-
-    public void setLigneBilans(List<LigneBilan> ligneBilans) {
-        this.ligneBilans = ligneBilans;
-    }
 }

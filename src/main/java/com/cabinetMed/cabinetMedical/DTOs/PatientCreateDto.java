@@ -1,12 +1,13 @@
 package com.cabinetMed.cabinetMedical.DTOs;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
-import jakarta.persistence.Temporal;
-import jakarta.persistence.TemporalType;
+
 import jakarta.validation.constraints.NotBlank;
+import lombok.Builder;
 
 import java.util.Date;
 
+@Builder
 public record PatientCreateDto (
     Long id,
     @NotBlank(message = "Nom est obligatoire.")
